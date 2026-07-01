@@ -1,0 +1,225 @@
+canonical_identifier: bkk:krp/KR6k0072/v1
+canonical_location: https://kanripo.org/bkk/KR6k0072/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說目連問戒律中五百輕重事
+  identifiers:
+    alt_id:
+    - T24n1483a
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T24/T24n1483a.xml
+    old_id: T24n1483a
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit1
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0072_000.yaml, hash: 'sha256:44e8f843780f158cb2c381df498c6a0a219a7e9a9bd55711632ad823fa067e5e'}
+  - {seq: 1, filename: KR6k0072_001.yaml, hash: 'sha256:4525311a8d0219894ba374df919102979093fd8531a1cdf25a21a2614b1cfd09'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6k0072_001.markers.yaml, hash: 'sha256:13cf96fec27595698ad57bc82555e258475e913af9c427bfe4b236fc31c5ad3e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 13694
+  label: 佛說目連問戒律中五百輕重事
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 五篇事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-2
+    span:
+    - body
+    - 300
+    - 300
+  label: 2 佛事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-3
+    span:
+    - body
+    - 1728
+    - 1728
+  label: 3 法事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-4
+    span:
+    - body
+    - 2090
+    - 2090
+  label: 4 結界法品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-5
+    span:
+    - body
+    - 2956
+    - 2956
+  label: 5 歲坐事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-6
+    span:
+    - body
+    - 4196
+    - 4196
+  label: 6 度人事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-7
+    span:
+    - body
+    - 4745
+    - 4745
+  label: 7 受戒事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-8
+    span:
+    - body
+    - 5465
+    - 5465
+  label: 8 受施事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-9
+    span:
+    - body
+    - 6347
+    - 6347
+  label: 9 疾病事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-10
+    span:
+    - body
+    - 6612
+    - 6612
+  label: 10 比丘死亡事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-11
+    span:
+    - body
+    - 7335
+    - 7335
+  label: 11 三衣事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-12
+    span:
+    - body
+    - 7605
+    - 7605
+  label: 12 缽事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-13
+    span:
+    - body
+    - 7873
+    - 7873
+  label: 13 雜事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-14
+    span:
+    - body
+    - 11427
+    - 11427
+  label: 14 三自歸事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-15
+    span:
+    - body
+    - 11733
+    - 11733
+  label: 15 五戒事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-16
+    span:
+    - body
+    - 12002
+    - 12002
+  label: 16 十戒事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-17
+    span:
+    - body
+    - 12108
+    - 12108
+  label: 17 沙彌品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-18
+    span:
+    - body
+    - 12704
+    - 12704
+  label: 18 歲坐竟懺悔文
+  type: mulu
+  level: 1
+hash: sha256:795ef505eb233ba050a62afc05d50737cfa0e4a6a26926f206b3e3b394588051
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

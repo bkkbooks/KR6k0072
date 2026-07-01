@@ -1,0 +1,218 @@
+canonical_identifier: bkk:krp/KR6k0072/T/v1
+canonical_location: https://kanripo.org/bkk/KR6k0072/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說目連問戒律中五百輕重事
+  identifiers:
+    krp: KR6k0072
+    cbeta: T24n1483a
+    cbeta_old_id: T24n1483a
+    authorityid: CA0002310a
+    json_key: T1483a
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T24/T24n1483a.xml
+    old_id: T24n1483a
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0072_000-T.yaml, hash: 'sha256:44e8f843780f158cb2c381df498c6a0a219a7e9a9bd55711632ad823fa067e5e'}
+  - {seq: 1, filename: KR6k0072_001-T.yaml, hash: 'sha256:5eb3f15a149a006cb23e9a0e9579bb3b894cf71d531f0b6232b498e3694a970d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0072_000-T.markers.yaml, hash: 'sha256:a558f8c06830df22202c6551c2279f81dfdecedb761c5c8dfec319dce0f6794d'}
+  - {seq: 1, role: markers, filename: assets/KR6k0072_001-T.markers.yaml, hash: 'sha256:5b8bb2e64c15f62f21d19d582c23ec80a191d5774623b1aeae7ed0f2bee0b41c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 13694
+  label: 佛說目連問戒律中五百輕重事
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 五篇事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-2
+    span:
+    - body
+    - 300
+    - 300
+  label: 2 佛事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-3
+    span:
+    - body
+    - 1728
+    - 1728
+  label: 3 法事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-4
+    span:
+    - body
+    - 2090
+    - 2090
+  label: 4 結界法品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-5
+    span:
+    - body
+    - 2956
+    - 2956
+  label: 5 歲坐事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-6
+    span:
+    - body
+    - 4196
+    - 4196
+  label: 6 度人事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-7
+    span:
+    - body
+    - 4745
+    - 4745
+  label: 7 受戒事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-8
+    span:
+    - body
+    - 5465
+    - 5465
+  label: 8 受施事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-9
+    span:
+    - body
+    - 6347
+    - 6347
+  label: 9 疾病事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-10
+    span:
+    - body
+    - 6612
+    - 6612
+  label: 10 比丘死亡事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-11
+    span:
+    - body
+    - 7335
+    - 7335
+  label: 11 三衣事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-12
+    span:
+    - body
+    - 7605
+    - 7605
+  label: 12 缽事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-13
+    span:
+    - body
+    - 7873
+    - 7873
+  label: 13 雜事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-14
+    span:
+    - body
+    - 11427
+    - 11427
+  label: 14 三自歸事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-15
+    span:
+    - body
+    - 11733
+    - 11733
+  label: 15 五戒事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-16
+    span:
+    - body
+    - 12002
+    - 12002
+  label: 16 十戒事品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-17
+    span:
+    - body
+    - 12108
+    - 12108
+  label: 17 沙彌品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0072_T_001-mulu-18
+    span:
+    - body
+    - 12704
+    - 12704
+  label: 18 歲坐竟懺悔文
+  type: mulu
+  level: 1
+hash: sha256:bc94e23b3bbd7c88bd1543af4ef05d6ddc3795d53efc1bf2eea5f3b12db43142

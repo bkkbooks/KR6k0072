@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0072/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說目連問戒律中五百輕重事
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T24/T24n1483a.xml
+    old_id: T24n1483a
+hash: sha256:44e8f843780f158cb2c381df498c6a0a219a7e9a9bd55711632ad823fa067e5e
