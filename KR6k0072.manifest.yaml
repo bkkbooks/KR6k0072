@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0072_000.yaml, hash: 'sha256:44e8f843780f158cb2c381df498c6a0a219a7e9a9bd55711632ad823fa067e5e'}
-  - {seq: 1, filename: KR6k0072_001.yaml, hash: 'sha256:4525311a8d0219894ba374df919102979093fd8531a1cdf25a21a2614b1cfd09'}
+  - {seq: 1, filename: KR6k0072_001.yaml, hash: 'sha256:5eb3f15a149a006cb23e9a0e9579bb3b894cf71d531f0b6232b498e3694a970d'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6k0072_001.markers.yaml, hash: 'sha256:13cf96fec27595698ad57bc82555e258475e913af9c427bfe4b236fc31c5ad3e'}
+  - {seq: 0, role: markers, filename: assets/KR6k0072_000.markers.yaml, hash: 'sha256:9f675d32d5ebf933c443acd5ccd998cf95e8025285f3ebd60755b727eaebb37d'}
+  - {seq: 1, role: markers, filename: assets/KR6k0072_001.markers.yaml, hash: 'sha256:50ba7603da53c04c9991ebcf6110d1bcdb976c28ae0aaef02172200e32d605b2'}
 table_of_contents:
 - ref:
     seq: 1
@@ -219,7 +220,4 @@ table_of_contents:
   label: 18 歲坐竟懺悔文
   type: mulu
   level: 1
-hash: sha256:795ef505eb233ba050a62afc05d50737cfa0e4a6a26926f206b3e3b394588051
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:fbb94f4e5174313ea484078177006ad89233997f1c476959aabf9c8229bca4df
