@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0072/v1
 canonical_location: https://kanripo.org/bkk/KR6k0072/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說目連問戒律中五百輕重事
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0072_000.yaml, hash: 'sha256:44e8f843780f158cb2c381df498c6a0a219a7e9a9bd55711632ad823fa067e5e'}
-  - {seq: 1, filename: KR6k0072_001.yaml, hash: 'sha256:5eb3f15a149a006cb23e9a0e9579bb3b894cf71d531f0b6232b498e3694a970d'}
+  - {seq: 1, filename: KR6k0072_001.yaml, hash: 'sha256:5854bd4e3332ecf258cd166cf0f540fd5153aab01672564793ffd69466bc1347'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0072_000.markers.yaml, hash: 'sha256:9f675d32d5ebf933c443acd5ccd998cf95e8025285f3ebd60755b727eaebb37d'}
-  - {seq: 1, role: markers, filename: assets/KR6k0072_001.markers.yaml, hash: 'sha256:50ba7603da53c04c9991ebcf6110d1bcdb976c28ae0aaef02172200e32d605b2'}
+  - {seq: 1, role: markers, filename: assets/KR6k0072_001.markers.yaml, hash: 'sha256:4d51aa079e9a3283e2ffff90530abcb41587dd8367213c024c82f3c0fbfedff4'}
 table_of_contents:
 - ref:
     seq: 1
@@ -220,4 +220,7 @@ table_of_contents:
   label: 18 歲坐竟懺悔文
   type: mulu
   level: 1
-hash: sha256:fbb94f4e5174313ea484078177006ad89233997f1c476959aabf9c8229bca4df
+hash: sha256:7416898107fc3e0f9ae4aacbfed9fcb118ef52737719d143152eff4fd030654f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
